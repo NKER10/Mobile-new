@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hire Me | Discord Services</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ===== Scroll Animation (AOS-style) ===== */
+.hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Header ===== */
+header {
+  background: #0b1220;
+  padding: 25px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  border-bottom: 1px solid #1e293b;
+}
+
+/* ===== Nav ===== */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 15px;
+  background: #0a0f1a;
+}
+
+nav a {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-shadow: 0 0 10px #38bdf8;
+}
+
+/* ===== Hero ===== */
+#hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* ===== Button ===== */
+button {
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(56,189,248,0.4);
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Chat Widget ===== */
+#chatBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #38bdf8;
+  border: none;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(56,189,248,0.6);
+  font-size: 18px;
+}
+
+/* Chat box */
+#chatBox {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 280px;
+  background: #0b1220;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+#chatHeader {
+  background: #38bdf8;
+  color: black;
+  padding: 10px;
+  font-weight: bold;
+}
+
+#chatMessages {
+  height: 150px;
+  padding: 10px;
+  font-size: 13px;
+  overflow-y: auto;
+}
+
+#chatInput {
+  display: flex;
+}
+
+#chatInput input {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+
+#chatInput button {
+  padding: 8px;
+  border-radius: 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>Discord Server Setup Services</header>
+
+<nav>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="hero" class="hidden">
+  <h1>Professional Discord Server Setup</h1>
+  <p>Modern, automated and clean Discord servers built for communities.</p>
+</section>
+
+<section id="services">
+  <h2 class="hidden">Services</h2>
+
+  <div class="card hidden">
+    <h3>Server Setup</h3>
+    <p>Full Discord server creation with structure, roles, and channels.</p>
+  </div>
+
+  <div class="card hidden">
+    <h3>Bot Setup</h3>
+    <p>Moderation, logs, welcome systems and automation bots.</p>
+  </div>
+
+  <div class="card hidden">
+    <h3>RP Systems</h3>
+    <p>Advanced roleplay systems with ranks, factions, and rules.</p>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2 class="hidden">Pricing</h2>
+
+  <div class="card hidden">
+    <h3>Basic</h3>
+    <p>$10 - Simple setup</p>
+  </div>
+
+  <div class="card hidden">
+    <h3>Advanced</h3>
+    <p>$25 - Full setup with bots</p>
+  </div>
+
+  <div class="card hidden">
+    <h3>Premium</h3>
+    <p>$50 - Full custom system build</p>
+  </div>
+</section>
+
+<section id="contact" class="hidden">
+  <h2>Contact</h2>
+  <p>DM:Noah (un52910163)</p>
+  <button>Hire Me</button>
+</section>
+
+<footer style="text-align:center;padding:20px;">
+  © 2026 Discord Services
+</footer>
+
+
+// ===== Scroll animation (AOS style) =====
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+
+}
+</script>
+
+</body>
+</html>
